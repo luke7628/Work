@@ -1,0 +1,260 @@
+Device Name
+MAC Address
+Model
+OEM Version
+OS Version
+Path
+Activation Lock
+Activation Lock Bypass Code
+Activation Lock Bypass Code Status
+Activation Lock Supported
+Agent Check-in Time
+Agent Compatible
+Agent Connect Time
+Agent Disconnect Time
+Agent Mode
+Agent Online
+Agent Upgrade Enabled
+Agent Version
+AgentCompatibilityStatus
+Agentless
+Android Account Type
+Android API Level
+Android Enterprise Email Address
+Android Enterprise Management Type
+Android Enterprise Profile Disabled
+Android Enterprise Provision Stage
+Android ID
+Android Security Patch Level
+Annotated Asset ID
+Annotated Location
+Annotated User
+Antivirus Quarantine Emptied
+Antivirus Version
+APN
+Apple Business Manager User ID
+Application Feedback Enabled
+Arbitrary Strength Unit
+Assigned to Authenticating User
+Attestation Status
+Auto Update Expiration
+Available External Storage
+Available Memory
+Available SD Card Storage
+Available Storage
+Azure Compliance Status
+Azure Device ID
+Azure Registration Mode
+Azure Registration Status
+Azure User ID
+Battery Backup Status
+Battery Health
+Battery Percentage
+BIOS Version
+BitLocker Recovery Key(s) Available
+Bluetooth MAC Address
+Bootstrap Token
+Build Version
+Can Reset Passcode
+Carrier Code
+Carrier Settings Version
+Cellular Carrier
+Cellular Signal Strength
+Cellular Technology
+Compliance Status
+Compliance Status (deprecated)
+CPU Type
+Current MCC
+Current MNC
+Custom Property 1
+Custom Property 2
+Custom Property 3
+Data Roaming Enabled
+Deployment Server
+Deployment Server Port
+Device Admin Active
+Device Family
+Device ID
+Device Kind
+Device Mode
+Device Policy Controller
+Distribution Type
+DM Revision
+Do Not Disturb Enabled
+Dock MAC Address
+Domain Name
+ELM Status
+Email Address
+Encrypted
+Enrollment Terms & Conditions Accepted Time
+Enrollment Terms & Conditions Accepted Version
+Enrollment Terms & Conditions Rule
+Enrollment Terms & Conditions Rule ID
+Enrollment Terms & Conditions Status
+Enrollment Time
+Enrollment type
+Enterprise Name
+eSIM Carrier Network
+eSIM Carrier Settings Version
+eSIM Data Preferred
+eSIM ICCID
+eSIM Identifier
+eSIM IMEI / MEID / ESN
+eSIM Mobile Country Code
+eSIM Mobile Network Code
+eSIM Phone Number
+eSIM Roaming Enabled
+eSIM Subscriber Number
+eSIM Subscription ID
+eSIM Voice Preferred
+Estimated Resident Users Count
+Ethernet MAC Address
+Exchange Access Request
+Exchange Blocked (deprecated)
+Exchange Status (Using ERG)
+Extended OEM Version
+FileVault Enabled
+FileVault Recovery Key Type
+Find My iPhone Enabled
+Firmware Password - Requires Restart
+Firmware Password Enabled
+Firmware Version
+First Name
+Hardware Encryption Capabilities
+Hardware Serial Number
+Hardware Version
+ICCID
+ICCID SIM 2
+Identifier
+IMEI / MEID / ESN
+IMEI / MEID / ESN / SIM 2
+IP Address
+IPv6
+Is Charging
+Is Decryption Key Set
+Is Device Locked
+Is Shared iPad
+IsAgentOSDeprecated
+IsDynamicAdminPasswordAvailable
+IsVpnServerEnabled
+iTunes Hash ID
+iTunes Store Active
+KNOX Attestation Capability
+KNOX Attestation Status
+KNOX Capability
+Knox E-FOTA Enrollment Status
+Knox E-FOTA Policy Name
+Knox E-FOTA Policy Status
+Knox E-FOTA Target Firmware Type
+Knox E-FOTA Target Firmware Version
+Knox E-FOTA Update Status
+Knox E-FOTA Upload Status
+KNOX License Device ID
+KNOX License Status
+KPE Status
+Language
+Last Logged On At
+Last Logged On User
+Last Name
+Last Scan Date And Time
+Last Sync
+Learning
+LifeGuard OTA Enrollment Status
+Lost Mode
+Manage Updates
+Managed Apple ID
+ManagedAppleIDDefaultDomains.$$
+Management Protocol
+Manufacture Date
+Manufacturer
+Manufacturer Serial Number
+Marketing Name
+Maximum number of Users
+MDM Client Certificate Hash
+MDM Profile Certificate Expiry
+MDM Profile Updated On
+MDM Status Update
+Middle Name
+Mobile Serial Number
+Model Number
+Modem Firmware Version
+MX Version
+Name
+Network BSSID
+Network Connection Type
+Network RSSI
+Network SSID
+Notes
+Online Authentication Grace Period
+OS Base Edition
+OS Edition
+OS Secure
+OS Upgrade Status
+Passcode Enabled
+Personal Hotspot Enabled
+Personalized Name
+Phone Number
+Phone Number SIM 2
+Platform
+Platform Version
+Plugin Version
+Processor
+Processor Type
+Product Name
+Radio Version
+Rapid Security Response Version
+Recovery Key Escrowed
+Recovery Lock
+Remote Control Session
+Remote Control Version
+Require Updates Approval
+Resident Users Count
+Roaming
+Roaming SIM 2
+S Mode
+Scan Duration
+Scan Result
+Screen Resolution
+SE For Android Status
+Secondary Current MCC
+Secondary Current MNC
+Secondary ICCID
+Secondary IMEI
+Secondary Phone Number
+Secondary Signal Strength
+Secondary Sim Carrier Network
+Secondary Subscriber Number
+Shared Device Current User
+Shared Device Current User Status
+Shared Device Last User
+ShowDeviceLoggedInUser
+SIM Carrier Network
+Subscriber MCC
+Subscriber MNC
+Subscriber Number
+Subscriber Number SIM 2
+Supervised
+Supported End Date
+System Integrity Protection
+Target OS Version
+Time Zone
+Total External Storage
+Total Memory
+Total SD Card Storage
+Total Storage
+UPN
+User ID Hash
+User Phone Number
+User Profile Assignee
+UserAccountsCount
+Username
+Users.Email
+Users.Type
+Value
+Voice Roaming Enabled
+VPN IP Address
+VPN IPv6
+WAN IP Address
+Wifi MAC Address
+Will Auto Renew
+XTreme Hub Enabled

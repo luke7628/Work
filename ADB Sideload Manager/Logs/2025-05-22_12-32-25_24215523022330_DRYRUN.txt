@@ -1,0 +1,5 @@
+[DRYRUN] Simulated sideload on device 24215523022330 using file C:\ADB\Deploy_Sideload_Manager\File\Factory Reset\Android 10 FactoryReset_V2.zip 
+[INFO] Start Time: Thu 22/05/2025 12:32:29.64 
+[INFO] Command That Would Run: C:\ADB\Deploy_Sideload_Manager\ADB\adb.exe -s 24215523022330 sideload "C:\ADB\Deploy_Sideload_Manager\File\Factory Reset\Android 10 FactoryReset_V2.zip" 
+[DRYRUN] No actual sideload performed. 
+[DRYRUN] Completed at Thu 22/05/2025 12:32:29.65 

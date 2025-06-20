@@ -1,0 +1,4 @@
+Log created at 2025-06-10 10:30:38.135004
+
+[WOOLWORTHS GROUP LIMITED - HCFDC- P1 2025 COMPLETED.xlsx] Stats: {'Raw_File': 'WOOLWORTHS GROUP LIMITED - HCFDC- P1 2025 COMPLETED.xlsx', 'Total_SN': 920, 'Matched': np.int64(47), 'Mismatched': np.int64(873), 'Duplicate_SN_Estimate': np.int64(16), 'Missing_Syteline': np.int64(123)}
+[WOOLWORTHS GROUP LIMITED - HCFDC- P1 2025 COMPLETED.xlsx] Output saved to: C:\SN Wash\WWS_Report_Checked\WOOLWORTHS GROUP LIMITED - HCFDC- P1 2025 COMPLETED_Checked_20250610_1030.xlsx
